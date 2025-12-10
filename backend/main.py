@@ -104,6 +104,8 @@ def login(data: LoginData):
 
     # Demo-Passwortprüfung (in echten Projekten niemals so!)
     if data.username == "admin" and data.password == "1234":
-        return {"message": "Login successful"}
+        return {
+            "message": "Login successful"
+        }  # return erzeugt immer HTTP-Status 200 OK
 
     return {"message": "Invalid username or password"}

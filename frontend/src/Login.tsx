@@ -10,7 +10,7 @@
  */
 
 import { useState } from "react";
-
+import "./login.css";
 export default function Login() {
   /**
    * @state username
@@ -86,38 +86,43 @@ export default function Login() {
    * - Die Backend-Antwort wird im <p>{message}</p> angezeigt.
    */
   return (
-    <div>
-      <h1>Login</h1>
-      <p>Bitte geben Sie Ihre Anmeldedaten ein:</p>
+    <div className="login-page">
+        <div className="login-card">
+            <h1 className="login-title">Login</h1>
+            <p className="login-subtitle">Bitte geben Sie Ihre Anmeldedaten ein:</p>
 
-      <form onSubmit={handleSubmit}>
-        <div>
-          <label>Benutzername:</label>
+            <form className="login-form" onSubmit={handleSubmit}>
+                <div className="login-row">
+                <label className="form-label">Benutzername:</label>
 
-          {/* Eingabefeld für Benutzername – kontrollierte Komponente */}
-          <input
-            type="text"
-            value={username}
-            onChange={(e) => setUsername(e.target.value)}
-          />
+                {/* Eingabefeld für Benutzername – kontrollierte Komponente */}
+                <input
+                    className="form-input"
+                    type="text"
+                    value={username}
+                    onChange={(e) => setUsername(e.target.value)}
+                />
+                </div>
+
+                <div className="login-row">
+                <label className="form-label">Passwort:</label>
+
+                {/* Eingabefeld für Passwort – kontrollierte Komponente */}
+                <input
+                    className="form-input"
+                    type="password"
+                    value={password}
+                    onChange={(e) => setPassword(e.target.value)}
+                />
+                </div>
+
+                <button className="login-button" type="submit">Anmelden</button>
+            </form>
+
+            {/* Hier wird die Backend-Antwort angezeigt */}
+            <p className="login-message">{message}</p>
+            </div>
         </div>
-
-        <div>
-          <label>Passwort:</label>
-
-          {/* Eingabefeld für Passwort – kontrollierte Komponente */}
-          <input
-            type="password"
-            value={password}
-            onChange={(e) => setPassword(e.target.value)}
-          />
-        </div>
-
-        <button type="submit">Anmelden</button>
-      </form>
-
-      {/* Hier wird die Backend-Antwort angezeigt */}
-      <p>{message}</p>
-    </div>
+        
   );
 }

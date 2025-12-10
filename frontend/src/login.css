@@ -1,0 +1,76 @@
+/* 
+ * Basis-Reset für das gesamte Dokument
+ * -----------------------------------
+ * Wir setzen html, body und #root auf:
+ *  - margin: 0   → entfernt den Standard-Außenabstand des Browsers
+ *  - padding: 0  → entfernt Standard-Innenabstand
+ *  - height: 100% → erlaubt später, dass Kinder-Elemente die volle Höhe nutzen
+ *
+ * Dies ist notwendig, damit unsere Login-Seite wirklich den ganzen Bildschirm einnimmt.
+ */
+html,
+body,
+#root {
+    margin: 0;
+    padding: 0;
+    height: 100%;
+    font-size: 16px;
+    font-family: "Arial", sans-serif;
+}
+
+/* 
+ * Zentrierung der Login-Seite
+ * ---------------------------
+ * .login-page ist das äußere Container-Element der Login-Komponente.
+ * 
+ * display: flex;               → aktiviert Flexbox
+ * justify-content: center;     → zentriert horizontal
+ * align-items: center;         → zentriert vertikal
+ * height: 100vh;               → nimmt 100% der sichtbaren Bildschirmhöhe ein
+ *
+ * Ergebnis: Die Login-Karte steht exakt in der Mitte des Bildschirms.
+ */
+.login-page {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.login-card {
+    background: rgb(165, 156, 156);/* Hintergrund */
+    padding:30px; /* Innenabstand */
+    border-radius: 8px; /* leicht abgerundete Ecken */
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);/* ganz leichte Schatten */
+    width: 400px; /* feste Breite */
+}
+.form-input{
+    width: 100%;
+    padding: 8px;
+    margin-top: 5px;
+    margin-bottom: 15px;
+    border: 1 px solid #ccc;
+    border-radius: 5px;
+    font-size: 16px;
+    box-sizing: border-box;
+}
+.login-button{
+    width: 100%;     /* volle Breite wie die Inputs */
+    padding: 10px;   /* angenehme Höhe */
+    background-color: rgb(139, 139, 167);
+    color: white;
+    border-radius: 5px;  /* leicht abgerundet */
+    border: none;     /* kein Rand */
+    cursor: pointer;  /* leicht abgerundet */
+    transition: background-color 0.2s ease;
+
+}
+.login-button:hover {
+    background-color: rgb(99, 99, 121); /* dunkleres Blau beim Hover */
+}
+
+.login-message{
+    margin-top: 15px;
+    font-size: 14px;
+    color: red;
+}
