@@ -8,7 +8,7 @@ Ein kleines Fullstack-Projekt bestehend aus:
 
 ---
 
-## 🚀 Funktionen
+## Funktionen
 
 - Login-Formular (Benutzername + Passwort)
 - POST-Request an das Backend
@@ -18,7 +18,7 @@ Ein kleines Fullstack-Projekt bestehend aus:
 
 ---
 
-## 🛠️ Technologie-Stack
+## Technologie-Stack
 
 ### Frontend
 - React (Vite)
@@ -31,13 +31,13 @@ Ein kleines Fullstack-Projekt bestehend aus:
 
 ---
 
-## 📂 Projektstruktur
+## Projektstruktur
 <img width="467" height="403" alt="image" src="https://github.com/user-attachments/assets/2bea9d2b-fe60-43e3-a09c-ed1a535f9c89" />
 
 
 ---
 
-## ▶️ Start des Projekts
+##Start des Projekts
 
 ### Backend starten:
 
